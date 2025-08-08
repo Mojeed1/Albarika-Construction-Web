@@ -11,7 +11,7 @@
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css">
 
       <!--=============== SWIPER CSS ===============-->
-      <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+      <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
 
       <!--=============== CSS ===============-->
       <link rel="stylesheet" href="styles.css">
@@ -161,7 +161,7 @@
 
                     <a href="#contact" class="button">Contact Now</a>
               </div>
-              <div class="services__swiper swiper">
+              <div class="service-swiper swiper mySwiper">
                  <div class="swiper-wrapper">
 
                     <article class="services__card swiper-slide">
@@ -224,18 +224,10 @@
                          </p>
                     </article>
                  </div>
-
+                <div class="swiper-pagination"></div>
               </div>
 
             </div>
-
-            <!-- Navigation Button -->
-                <div class="swiper-button-prev">
-                    <i class="ri-arrow-left-line"></i>
-                </div>
-               <div class="swiper-button-next">
-                <i class="ri-arrow-right-line"></i>
-               </div>
 
            <div class="services__shape">
 
@@ -427,7 +419,26 @@
       <script src="assets/js/scrollreveal.min.js"></script>
 
       <!--=============== SWIPER JS ===============-->
-      <script src="assets/js/swiper-bundle.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+      <!--=============== MAIN JS ===============-->
+      <script src="main.js"></script>
+
+        <script>var swiper = new Swiper(".mySwiper", {
+             slidesPerView: 1,
+              spaceBetween: 30,
+               freeMode: true,
+               pagination: {
+                el: ".swiper-pagination",
+               clickable: true,
+      },
+       breakpoints: {
+          700: {
+            slidesPerView: 2,
+          },
+        },
+    });
+  </script>
 
       <!--=============== MAIN JS ===============-->
       <script src="main.js"></script>

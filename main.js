@@ -43,18 +43,18 @@ window.addEventListener("scroll", bgHeader);
 bgHeader();
 
 /*=============== SWIPER SERVICES ===============*/
-const swiperServices = new Swiper(".services__swiper", {
-  loop: true,
-  grabCursor: true,
-  spaceBetween: 24,
-  slidesPerview: "auto",
+// const swiperServices = new Swiper(".services__swiper", {
+//   loop: true,
+//   grabCursor: true,
+//   spaceBetween: 24,
+//   slidesPerview: "auto",
 
-  // Navigation arrows
-  navigation: {
-    nextEl: ".swiper-button-next",
-    prevEl: ".swiper-button-prev",
-  },
-});
+//   // Navigation arrows
+//   navigation: {
+//     nextEl: ".swiper-button-next",
+//     prevEl: ".swiper-button-prev",
+//   },
+// });
 
 /*=============== SHOW SCROLL UP ===============*/
 const scrollUp = () => {

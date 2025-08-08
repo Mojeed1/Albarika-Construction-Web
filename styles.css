@@ -219,11 +219,6 @@ a .active-link {
   color: white;
 }
 
-/* Active link */
-/* .active-link {
-  color: var(--first-color);
-} */
-
 /*=============== HOME ===============*/
 .home {
   position: relative;
@@ -388,13 +383,12 @@ a .active-link {
 }
 .services__data {
   text-align: center;
-  margin-bottom: 3rem;
+  margin-bottom: 1rem;
 }
 .services__description {
   margin-bottom: 2rem;
 }
 .services__card {
-  /* max-width: 260px; */
   background-color: var(--container-color);
   border: 2px solid var(--gray-border);
   padding: 1rem 2rem;
@@ -402,6 +396,11 @@ a .active-link {
 }
 .services__card:hover {
   border-color: var(--first-color);
+}
+.swiper {
+  overflow-x: hidden;
+  margin: 5rem 0;
+  position: relative;
 }
 .services__icon {
   width: 70px;
@@ -425,34 +424,6 @@ a .active-link {
   background-color: var(--black-color);
   bottom: 0;
   left: 0;
-}
-
-/* Swiper class */
-.swiper {
-  margin-inline: initial;
-  padding-bottom: 4rem;
-}
-.swiper-button-prev::after,
-.swiper-button-next::after {
-  content: " ";
-}
-.swiper-button-next,
-.swiper-button-prev {
-  top: initial;
-  bottom: 0;
-  width: 32px;
-  height: 32px;
-  background-color: var(--container-color);
-  box-shadow: 0 2px 8px hsla(255, 8%, 4%, 0.1);
-  border-radius: 50%;
-  font-size: 1.5rem;
-  color: var(--title-color);
-}
-.swiper-button-prev {
-  left: calc(50% - 3rem);
-}
-.swiper-button-next {
-  right: calc(50% - 3rem);
 }
 /*=============== PROJECTS ===============*/
 .projects {
